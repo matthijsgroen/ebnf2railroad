@@ -1035,13 +1035,13 @@ __metadata:
   linkType: hard
 
 "flat@npm:^4.1.0":
-  version: 4.1.0
-  resolution: "flat@npm:4.1.0"
+  version: 4.1.1
+  resolution: "flat@npm:4.1.1"
   dependencies:
     is-buffer: "npm:~2.0.3"
   bin:
     flat: cli.js
-  checksum: 10c0/37f648e0b510cff79c65c30d98bc02f1219f117740db7f6b44a89f0f89d3faa7e7fc0fd2fdcfb935c5ee0ea55feb337ec413ed96e1b6bc6ab7c2432a7d81f10e
+  checksum: 10c0/5a94ddd3162275ddf10898d68968005388e1a3ef31a91d9dc1d53891caa1f143e4d03b9e8c88ca6b46782be19d153a9ca90899937f234c8fb3b58e7b03aa3615
   languageName: node
   linkType: hard
 
